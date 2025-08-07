@@ -1,0 +1,29 @@
+Qantas Ticket Price Breakdown and Fare Components:
+
+FARE COMPONENTS:
+- Base fare: Core flight cost determined by route and demand
+- Government taxes: Airport departure taxes and security fees
+- Fuel surcharge: Variable component based on current fuel costs
+- Airport fees: Terminal and landing charges
+- Service fees: Booking and processing charges
+- Optional extras: Seat selection, meals, entertainment, baggage
+- Currency conversion: Applied for international bookings
+
+FARE TYPES:
+- Red e-Deal: Lowest fare with restrictions
+- Red e-Deal Plus: Includes seat selection and changes
+- Flex: Fully flexible with free changes
+- Business: Premium cabin with lounge access
+- First: Luxury cabin with premium services
+
+ADDITIONAL CHARGES:
+- Seat selection fees: Vary by route and seat type
+- Change fees: Depend on fare type and timing
+- Cancellation fees: Based on fare conditions
+- Payment processing fees: May apply for certain payment methods
+
+TAX BREAKDOWN:
+- Passenger Service Charge (PSC): Airport departure fees
+- Security charges: Aviation security fees
+- International departure tax: Government imposed
+- Goods and Services Tax (GST): Applied where applicable
